@@ -1,0 +1,99 @@
+@import "./_variables.scss";
+
+.footer{
+    background-color: #535353;
+}
+
+.footer_logo{
+    width: $procent;
+    margin: 0 auto;
+    border-bottom: 2px solid #6278B4;
+    max-width: 1120px;
+    padding-top: 32px;
+    padding-bottom: 28px;
+}
+
+.footer_contact{
+    width: $procent;
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+.contact{
+    font-family: $fony-famili--jost;
+    font-weight: $weight500;
+    font-size: 24px;
+    line-height: $procent;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+    margin-top: 32px;
+    margin-bottom: 32px;
+}
+
+.footer_card{
+    width: $procent;
+    max-width: 1120px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer_location{
+    width: $procent;
+    max-width: 298px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 73px;
+}
+
+.footer_email{
+    width: $procent;
+    max-width: 167px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 88px;
+}
+
+
+
+
+.footer_phone{
+    width: $procent;
+    max-width: 192px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 88px;
+}
+
+.footer_text--location{
+    font-family: $fony-famili--jost;
+    font-weight: $weight400;
+    font-size: 20px;
+    line-height: $procent;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+    padding-left: 12px;
+}
+
+.footer_text--email{
+    font-family: $fony-famili--jost;
+    font-weight: $weight400;
+    font-size: 20px;
+    line-height: $procent;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+    padding-left: 12px;
+}
+
+.footer_text--phone{
+    font-family: $fony-famili--jost;
+    font-weight: $weight400;
+    font-size: 20px;
+    line-height: $procent;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+    padding-left: 12px;
+}

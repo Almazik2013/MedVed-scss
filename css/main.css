@@ -1,0 +1,358 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.header {
+  background-color: #DDF9FF;
+}
+
+.header_container {
+  width: 100%;
+  margin: 0 auto;
+  max-width: 1192px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 32px;
+}
+
+.header_container--content {
+  width: 100%;
+  max-width: 717px;
+  margin-right: 71px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.header_container--content--link {
+  font-family: Jost;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 34.68px;
+  letter-spacing: 0%;
+  color: #3A2E2E;
+  text-decoration: none;
+}
+
+.pets {
+  width: 100%;
+  background-color: #DDF9FF;
+}
+
+.pets_container {
+  width: 100%;
+  max-width: 1192px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  padding-top: 35px;
+  padding-bottom: 48px;
+  align-items: center;
+}
+
+.pets_container--content {
+  width: 100%;
+  max-width: 562px;
+}
+
+.pets_container--content--sobetitle {
+  font-family: Jost;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 34.68px;
+  letter-spacing: 0%;
+  color: #6278B4;
+  padding-bottom: 16px;
+}
+
+.pets_container--content--title {
+  font-family: Jost;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 49.68px;
+  letter-spacing: 0%;
+  color: #3A2E2E;
+  padding-bottom: 16px;
+}
+
+.pets_container--content--text {
+  font-family: Jost;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 30.6px;
+  letter-spacing: 0%;
+  color: #3A2E2E;
+  width: 214px;
+  padding-bottom: 32px;
+}
+
+.pets_container--content--button {
+  box-shadow: 0px 4px 10px 0px rgba(0, 0, 0, 0.2509803922);
+  font-family: Jost;
+  font-weight: 900;
+  font-size: 20px;
+  line-height: 30.6px;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+  background-color: #6278B4;
+  border-radius: 30px;
+  padding-top: 16px;
+  padding-bottom: 15px;
+  padding-left: 22px;
+  padding-right: 21px;
+  border: none;
+}
+
+.services {
+  background-color: #FBFCFF;
+}
+
+.color {
+  color: #6278B4;
+}
+
+.services_title {
+  font-family: Jost;
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  padding-top: 24px;
+  padding-bottom: 18px;
+  border-bottom: 4px solid #6278B4;
+  width: 351px;
+  margin: 0 auto;
+}
+
+.services_container {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 1077px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.services_container--card {
+  width: 100%;
+  max-width: 314px;
+  margin-top: 47px;
+  margin-bottom: 52px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.services_container--title {
+  font-family: Jost;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 153%;
+  letter-spacing: 0%;
+  margin-left: 15px;
+  margin-top: 6px;
+}
+
+.services_container--text {
+  font-family: Jost;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 153%;
+  letter-spacing: 0%;
+  color: #3A2E2E;
+  margin-top: 25px;
+  margin-left: 15px;
+}
+
+.work {
+  background-color: #DDF9FF;
+}
+
+.work_container {
+  width: 100%;
+  max-width: 961px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+.work_container--content--title {
+  font-family: Jost;
+  font-weight: 900;
+  font-size: 48px;
+  line-height: 153%;
+  letter-spacing: 0%;
+  color: #6278B4;
+  padding-bottom: 28px;
+}
+
+.work_container--content--text {
+  font-family: Jost;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #3A2E2E;
+  max-width: 294px;
+}
+
+.work_container--content {
+  width: 100%;
+  max-width: 358px;
+  margin: 0 auto;
+  margin-top: 100px;
+  margin-bottom: 217px;
+}
+
+.specialists {
+  background-color: #FBFCFF;
+}
+
+.specialists_container {
+  border-bottom: 4px solid #6278B4;
+  width: 351px;
+  margin: 0 auto;
+  margin-bottom: 40px;
+}
+
+.specialists_container--title {
+  font-family: Jost;
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  width: 100%;
+  max-width: 327px;
+  margin: 0 auto;
+  margin-top: 32px;
+  margin-bottom: 18px;
+}
+
+.specialists_photo {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+.specialists_card {
+  width: 100%;
+  max-width: 352px;
+  margin: 0 auto;
+}
+
+.specialists_line {
+  margin: 0 auto;
+  border-top: 4px solid #3A2E2E;
+  max-width: 224px;
+  margin-top: 32px;
+}
+
+.specialists_title {
+  font-family: Jost;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #3A2E2E;
+  margin-top: 32px;
+  margin-bottom: 64px;
+}
+
+.footer {
+  background-color: #535353;
+}
+
+.footer_logo {
+  width: 100%;
+  margin: 0 auto;
+  border-bottom: 2px solid #6278B4;
+  max-width: 1120px;
+  padding-top: 32px;
+  padding-bottom: 28px;
+}
+
+.footer_contact {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.contact {
+  font-family: Jost;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+  margin-top: 32px;
+  margin-bottom: 32px;
+}
+
+.footer_card {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer_location {
+  width: 100%;
+  max-width: 298px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 73px;
+}
+
+.footer_email {
+  width: 100%;
+  max-width: 167px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 88px;
+}
+
+.footer_phone {
+  width: 100%;
+  max-width: 192px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 88px;
+}
+
+.footer_text--location {
+  font-family: Jost;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+  padding-left: 12px;
+}
+
+.footer_text--email {
+  font-family: Jost;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+  padding-left: 12px;
+}
+
+.footer_text--phone {
+  font-family: Jost;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+  padding-left: 12px;
+}

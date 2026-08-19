@@ -1,0 +1,33 @@
+@import "./_variables.scss";
+
+.header{
+    background-color:  #DDF9FF;
+}
+
+.header_container{
+  width: $procent;  
+  margin: 0 auto;
+  max-width: 1192px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 32px;
+}
+
+.header_container--content{
+    width: $procent;
+    max-width: 717px;
+    margin-right: 71px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.header_container--content--link{
+    font-family: $fony-famili--jost;
+    font-weight: $weight700;
+    font-size: 24px;
+    line-height: 34.68px;
+    letter-spacing: 0%;
+    color: #3A2E2E;
+    text-decoration: none;
+}
